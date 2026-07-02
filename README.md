@@ -22,7 +22,7 @@ O aplicativo `app.py` carrega a base de dados `ENB2012_data.xlsx` e permite:
 
 1. Abra o terminal na pasta do projeto:
    ```powershell
-   cd c:\Projetos\SAD
+   cd Pratica-02-N2-SAD
    ```
 
 2. Crie o ambiente virtual (se ainda não existir):
